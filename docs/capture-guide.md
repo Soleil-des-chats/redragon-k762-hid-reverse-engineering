@@ -16,3 +16,4 @@ Use the bus number from `lsusb` in place of `1`. Change one setting per capture.
 - Device numbers change on replug. Filtering on a wrong number can select an audio device.
 - Unfiltered bus captures may contain keystrokes or audio. Keep only control transfers before sharing.
 - Control transfers from other devices on the bus can remain. Review before publishing.
+- For clock packets, note the date, time and weekday shown in the VM when the software opens.

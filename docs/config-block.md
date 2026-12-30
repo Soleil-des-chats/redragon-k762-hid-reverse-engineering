@@ -15,7 +15,7 @@
 
 ## Observations
 
-- Sample A has `00` as static brightness (offset 58), the likely reason static looked black.
+- Sample A has `00` as static brightness (offset 58), the likely reason static looked black. Static colour works once a brightness is set and the palette is written.
 - Sample B has offset 9 = 1 with offset 10 = `0x13`, not the `0x15` seen for per-key elsewhere. Unexplained.
 - Brightness and colour choice bytes for effects above 17 follow the same pattern, but those effects were not validated.
 

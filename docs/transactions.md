@@ -29,5 +29,7 @@ reply 09 84 00 00 01 00 80 00 00 03 03 00 00 00 13 04 0b 01 13 20 01 01 00 02
 |:--|:--|
 | Change effect, brightness or speed | `0x84`, read, `0x04` |
 | Per-key colours | `0x84`, read, `0x06`, `0x04` (config write switches to per-key) |
+| Vendor software opening | `0x82` set and get, then `0x0b` |
+| Live colours | `0x08`, repeated |
 
 A pause of 50 ms after each report has worked. The minimum delay was not measured.

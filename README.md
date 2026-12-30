@@ -11,13 +11,17 @@ Research notes and technical data for the keyboard's RGB lighting (wired, `258a:
 | Config read, write, restore | Confirmed on the keyboard |
 | Per-key and solid colour | Confirmed |
 | Effects, brightness, speed | Confirmed |
-| OpenRGB support | Written, experimental |
-| udev rule | Drafted, not confirmed |
+| Live colours (`0x08`) | Confirmed |
+| Date and time (`0x0b`) | Confirmed |
+| OpenRGB support | Builds and works, including Direct mode |
+| udev rule | Confirmed |
 | Wireless modes, screen, macros, remapping | Not studied |
 
 ## To do
 
-- [ ] Build and test OpenRGB support
+- [x] Build and test OpenRGB support
+- [x] Test setting the clock from Linux
+- [ ] Map the per-effect settings
 - [ ] Find a way to read the colour palettes
 - [ ] Check whether writes go to flash memory
 

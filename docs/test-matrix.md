@@ -4,10 +4,12 @@ As of 30 December 2026, wired mode, one unit.
 
 | Function | Python prototype | OpenRGB |
 |:--|:--|:--|
-| Read config | Pass | Not tested |
+| Read config | Pass | Pass |
 | Restore config | Pass | Not implemented |
-| Solid colour, per-key | Pass | Not tested |
-| Effect selection | Pass | Not tested |
-| Brightness, speed | Pass | Not tested |
-| Built-in static colour | Not tested | Not tested |
-| Build | Not applicable | Failing: stale precompiled header, fix pending |
+| Solid colour, per-key | Pass | Pass |
+| Effect selection | Pass | Pass |
+| Brightness, speed | Pass | Pass |
+| Built-in static colour | Pass | Pass |
+| Live colours | Pass | Pass (Direct mode) |
+| Set date and time | Pass | Not implemented |
+| Build | Not applicable | Pass (precompiled headers off) |

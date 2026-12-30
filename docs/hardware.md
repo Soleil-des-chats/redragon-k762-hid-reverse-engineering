@@ -7,6 +7,7 @@
 | Wireless ID listed in vendor `KB.ini` | `258a:0150` (not tested) |
 | LED matrix | 21 columns x 6 rows (126 positions) |
 | Named keys mapped | 105 |
+| Screen | Date and time set with `0x0b` |
 
 ## HID interfaces
 

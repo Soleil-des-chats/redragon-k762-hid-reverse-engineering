@@ -11,3 +11,5 @@ Key names and LED numbers come from the vendor's `KB.ini`.
 Raw captures and vendor files are not included: captures can contain traffic from other devices, and vendor files belong to their owner.
 
 An early guess that report 6 carried the lighting data was wrong; captures showed report 9.
+
+Music mode was captured to find the live colour command. The clock format was decoded from captures taken at different dates and times.
