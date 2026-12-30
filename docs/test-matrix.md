@@ -10,6 +10,7 @@ As of 30 December 2026, wired mode, one unit.
 | Effect selection | Pass | Pass |
 | Brightness, speed | Pass | Pass |
 | Built-in static colour | Pass | Pass |
+| Effect colour and multicolour | Pass | Pass |
 | Live colours | Pass | Pass (Direct mode) |
 | Set date and time | Pass | Not implemented |
 | Build | Not applicable | Pass (precompiled headers off) |

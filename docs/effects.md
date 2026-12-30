@@ -24,4 +24,8 @@ Firmware numbers, observed on the keyboard. French names are from the vendor sof
 | 17 | Floraison | Blossom |
 | 18 | not listed | Broken: freezes the keyboard |
 
+## Settings
+
+Brightness and speed are offered for the effects in the vendor software. A colour and a multicolour option are offered for 2, 4, 5, 7, 8, 10, 11, 12 and 13.
+
 Do not select 18: unplug and replug the keyboard if it freezes. `0x15` (21) is *Personnalisé* (per-key).
