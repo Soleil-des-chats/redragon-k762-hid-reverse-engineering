@@ -28,4 +28,19 @@ Firmware numbers, observed on the keyboard. French names are from the vendor sof
 
 Brightness and speed are offered for the effects in the vendor software. A colour and a multicolour option are offered for 2, 4, 5, 7, 8, 10, 11, 12 and 13.
 
+## Colour values
+
+| Value | Colour with the default palette |
+|---|---|
+| 0 | Red |
+| 1 | Green |
+| 2 | Blue |
+| 3 | Yellow |
+| 4 | Magenta |
+| 5 | Cyan |
+| 6 | White |
+| 7 | Multicolour |
+
+Tested on Breathing (effect 2). Other effects with a colour option are expected to match.
+
 Do not select 18: unplug and replug the keyboard if it freezes. `0x15` (21) is *Personnalisé* (per-key).

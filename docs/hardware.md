@@ -4,7 +4,7 @@
 |:--|:--|
 | Model | Redragon Terraflare K762 Pro |
 | Wired USB ID | `258a:019d` (SINO WEALTH) |
-| Wireless ID listed in vendor `KB.ini` | `258a:0150` (not tested) |
+| Wireless ID listed in vendor `KB.ini` | `258a:0150`, see `wireless.md` |
 | LED matrix | 21 columns x 6 rows (126 positions) |
 | Named keys mapped | 105 |
 | Screen | Date and time set with `0x0b` |

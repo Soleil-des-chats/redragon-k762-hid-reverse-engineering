@@ -24,7 +24,7 @@ All commands are HID feature reports of 520 bytes, zero padded.
 | 10 | Effect: 0 off, 1-18, `0x15` per-key | Tested |
 | 56 + 2n | Brightness of effect n: 0, 5, 10, 15, 20 | Tested |
 | 57 + 2n, high nibble | Speed: 0 slowest, 4 fastest | Tested |
-| 57 + 2n, low nibble | Colour: `0` first palette colour, `7` multicolour | Tested |
+| 57 + 2n, low nibble | Colour: `0` to `6` select a palette slot, `7` multicolour | Tested |
 | 126-127 | Marker `5a a5` | Observed |
 
 Other offsets are unknown. Change only known bytes and write the rest back as read.

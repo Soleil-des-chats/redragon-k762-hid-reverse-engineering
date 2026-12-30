@@ -14,3 +14,9 @@ As of 30 December 2026, wired mode, one unit.
 | Live colours | Pass | Pass (Direct mode) |
 | Set date and time | Pass | Not implemented |
 | Build | Not applicable | Pass (precompiled headers off) |
+
+## 2.4G dongle
+
+Tested from Linux: config read, static colour, effect, effect colour, brightness, per-key colours, live colours and clock all pass.
+
+OpenRGB driver over the dongle: detection, modes and Direct mode pass.
