@@ -15,7 +15,7 @@ Research notes and technical data for the keyboard's RGB lighting (wired, `258a:
 | Date and time (`0x0b`) | Confirmed |
 | OpenRGB support | Builds and works, including Direct mode |
 | udev rule | Confirmed |
-| Wireless modes, screen, macros, remapping | Not studied |
+| Wireless modes, screen, macros, remapping | Started |
 
 ## To do
 
