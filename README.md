@@ -1,0 +1,45 @@
+# Redragon K762 HID reverse engineering
+
+Research notes and technical data for the keyboard's RGB lighting (wired, `258a:019d`).
+
+**Work in progress.**
+
+## Status
+
+| Area | State |
+|:--|:--|
+| Config read, write, restore | Confirmed on the keyboard |
+| Per-key and solid colour | Confirmed |
+| Effects, brightness, speed | Confirmed |
+| OpenRGB support | Written, experimental |
+| udev rule | Drafted, not confirmed |
+| Wireless modes, screen, macros, remapping | Not studied |
+
+## To do
+
+- [ ] Build and test OpenRGB support
+- [ ] Find a way to read the colour palettes
+- [ ] Check whether writes go to flash memory
+
+## Documentation
+
+| Document | Content |
+|:--|:--|
+| [Hardware](docs/hardware.md) | Identifiers, interfaces, matrix |
+| [HID descriptors](docs/hid-descriptors.md) | Decoded reports |
+| [Protocol](docs/protocol.md) | Packet format and commands |
+| [Transactions](docs/transactions.md) | Sequences and setup packets |
+| [Config block](docs/config-block.md) | 128-byte map with samples |
+| [Effects](docs/effects.md) | Firmware effect numbers |
+| [Key map](docs/key-map.md) | LED indices and matrix |
+| [Method](docs/method.md) | How the data was obtained |
+| [Capture guide](docs/capture-guide.md) | Reproducing the captures |
+| [Test matrix](docs/test-matrix.md) | What has been verified |
+| [Open questions](docs/open-questions.md) | What is still unknown |
+| [Safety](docs/safety.md) | Risks |
+
+Raw data is in [`data/`](data): descriptors, config and palette samples, CSV tables.
+
+## Warning
+
+`258a` vendor and product IDs are reused between keyboards with different firmware. Sending this protocol to another model may damage it. This project is not affiliated with Redragon.
