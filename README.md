@@ -17,7 +17,8 @@ Research notes and technical data for the keyboard's RGB lighting (wired, `258a:
 | udev rule | Confirmed |
 | 2.4G dongle: settings and effect colours | Working, see `docs/wireless.md` |
 | Screen upload (cable) | Working, see `docs/screen.md` |
-| Bluetooth, macros, remapping | Not studied |
+| Key remapping (cable, base layer) | Decoded, see `docs/keymap.md` |
+| Bluetooth, macros | Not studied |
 | 2.4G dongle: per-key and live colours | Working, see `docs/wireless.md` |
 
 ## To do

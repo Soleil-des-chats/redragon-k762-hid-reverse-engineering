@@ -16,4 +16,4 @@ A frame is 64,800 bytes: 126 chunks of 512 bytes and one of 288. The vendor soft
 
 The vendor software turned a 498x281, 51 frame GIF into 240x135, 40 frames at 100 ms. The limits of the keyboard itself are not known.
 
-Not studied: upload over the 2.4G dongle.
+Screen upload over the 2.4G dongle is not possible: use the cable. The vendor software refuses it; it has not been verified whether the keyboard itself would block it.

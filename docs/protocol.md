@@ -12,7 +12,10 @@ All commands are HID feature reports of 520 bytes, zero padded.
 | `0x04` | 128 | Write config | Tested |
 | `0x06` | 378 | Per-key colours | Tested |
 | `0x0a` | 512 | Effect colour palettes | Tested (static colour) |
+| `0x03` | 512 | Key map, see [keymap.md](keymap.md) | Captured |
 | `0x08` | 378 | Live colours, not saved | Tested |
+| `0x0c` | up to 512 | Screen pixels, see [screen.md](screen.md) | Tested |
+| `0x0d` | 5 | Screen upload begin and end | Tested |
 | `0x82` | 6 | Read when the vendor software opens; header byte 2 is `01` | Unknown |
 | `0x0b` | 14 | Date and time, sent on opening | Tested |
 

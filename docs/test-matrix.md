@@ -13,6 +13,7 @@ As of 30 December 2026, wired mode, one unit.
 | Effect colour and multicolour | Pass | Pass |
 | Live colours | Pass | Pass (Direct mode) |
 | Set date and time | Pass | Not implemented |
+| Key remapping | Pass | Not implemented |
 | Build | Not applicable | Pass (precompiled headers off) |
 
 ## 2.4G dongle
