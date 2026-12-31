@@ -25,6 +25,8 @@ Research notes and technical data for the keyboard's RGB lighting (wired, `258a:
 - [x] Build and test OpenRGB support
 - [x] Test setting the clock from Linux
 - [x] Map the per-effect settings
+- [x] Write screen image over USB
+- [ ] Write screen image over 2.4G dongle
 - [ ] Find a way to read the colour palettes
 - [ ] Check whether writes go to flash memory
 
