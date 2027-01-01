@@ -40,12 +40,10 @@ There are currently two related projects:
 
   **Note:** The source code and binaries are not publicly available yet.
 
+
 ## Research progress
 
-<badge color="success">71% complete</badge>
-
-**5 / 7 research tasks completed.**
-
+![Progress](https://img.shields.io/badge/Progress-71%25-brightgreen)
 This percentage represents the completion of the research checklist below, not the percentage of all keyboard features supported.
 
 ## Status
