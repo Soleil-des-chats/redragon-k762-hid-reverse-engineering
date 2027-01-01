@@ -45,7 +45,7 @@ There are currently two related projects:
 
 ![Progress](https://img.shields.io/badge/Progress-71%25-brightgreen)
 
-This percentage represents the completion of the research checklist below, not the percentage of all keyboard features supported.
+This is an estimated progress percentage based on the current research checklist. It does not represent the overall completion of keyboard feature support.
 
 ## Status
 
