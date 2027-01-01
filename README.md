@@ -44,6 +44,7 @@ There are currently two related projects:
 ## Research progress
 
 ![Progress](https://img.shields.io/badge/Progress-71%25-brightgreen)
+
 This percentage represents the completion of the research checklist below, not the percentage of all keyboard features supported.
 
 ## Status
