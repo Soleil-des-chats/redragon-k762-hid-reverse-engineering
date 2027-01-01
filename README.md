@@ -16,6 +16,16 @@ There is currently no standalone control software, executable, or published bina
 
 If you want to control your keyboard, see the related projects below.
 
+### Attribution
+
+If this research or its findings are used as the basis for software, tools, or other implementations, attribution to this project is appreciated and requested.
+
+Please include a reference to this repository in your project's documentation, README, or credits:
+
+[Redragon K762 HID Reverse Engineering](https://github.com/Soleil-des-chats/redragon-k762-hid-reverse-engineering)
+
+This request applies even when the implementation is independently written and does not directly copy this repository's documentation or code.
+
 ### Controlling your keyboard
 
 There are currently two related projects:
