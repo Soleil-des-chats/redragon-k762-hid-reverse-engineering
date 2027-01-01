@@ -1,8 +1,46 @@
-# Redragon K762 HID reverse engineering
+# Redragon K762 HID Reverse Engineering
 
-Research notes and technical data for the keyboard's RGB lighting (wired, `258a:019d`).
+Research notes and technical data for the keyboard's RGB lighting and HID protocol (wired, `258a:019d`).
 
 **Work in progress.**
+
+## About this project
+
+This repository is dedicated to **reverse engineering and documenting the Redragon K762 HID protocol**.
+
+It contains research notes, captured USB traffic, decoded packet structures, configuration maps, and technical documentation describing how the keyboard communicates with the host.
+
+**This is a reverse-engineering project, not a software application.**
+
+There is currently no standalone control software, executable, or published binary included in this repository. The focus is on understanding and documenting the protocol.
+
+If you want to control your keyboard, see the related projects below.
+
+### Controlling your keyboard
+
+There are currently two related projects:
+
+- **[OpenRGB – Experimental K762 support](https://github.com/Soleil-des-chats/OpenRGB/)**
+
+  An experimental, work-in-progress OpenRGB implementation supporting the keyboard's RGB lighting.
+
+  The implementation is not fully up to date and is currently somewhat outdated. It also does not provide complete 2.4 GHz dongle support.
+
+- **[TerraTerra](https://github.com/Soleil-des-chats/TerraTerra)**
+
+  A planned, general-purpose HID configuration application designed to support multiple keyboards and devices.
+
+  Its goal is to provide a unified interface for configuring compatible HID devices, rather than being limited to a single keyboard model.
+
+  Planned features include:
+  - RGB lighting control
+  - Key remapping
+  - Screen control and image uploads
+  - Clock and date configuration
+
+  The Redragon K762 is one of the devices being targeted, with support based on the reverse-engineering work documented in this repository.
+
+  **Note:** Development has not been published yet. The repository is currently empty, with no source code or binaries available.
 
 ## Status
 
@@ -48,8 +86,12 @@ Research notes and technical data for the keyboard's RGB lighting (wired, `258a:
 | [Open questions](docs/open-questions.md) | What is still unknown |
 | [Safety](docs/safety.md) | Risks |
 
-Raw data is in [`data/`](data): descriptors, config and palette samples, CSV tables.
+Raw data is available in [`data/`](data): descriptors, config and palette samples, CSV tables.
 
 ## Warning
 
-`258a` vendor and product IDs are reused between keyboards with different firmware. Sending this protocol to another model may damage it. This project is not affiliated with Redragon.
+`258a` vendor and product IDs are reused between keyboards with different firmware. Sending this protocol to another model may damage it.
+
+The findings documented here are specific to the tested hardware and firmware. Do not assume compatibility with other keyboards sharing the same USB identifiers.
+
+This project is not affiliated with Redragon.
