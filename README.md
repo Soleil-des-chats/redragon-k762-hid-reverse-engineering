@@ -40,11 +40,19 @@ There are currently two related projects:
 
   **Note:** The source code and binaries are not publicly available yet.
 
+## Research progress
+
+<badge color="success">71% complete</badge>
+
+**5 / 7 research tasks completed.**
+
+This percentage represents the completion of the research checklist below, not the percentage of all keyboard features supported.
+
 ## Status
 
 | Area | State |
 |:--|:--|
-| Config read, write, restore | Confirmed on the keyboard |
+| Config read, write, restore | Confirmed |
 | Per-key and solid colour | Confirmed |
 | Effects, brightness, speed | Confirmed |
 | Live colours (`0x08`) | Confirmed |
@@ -52,10 +60,15 @@ There are currently two related projects:
 | OpenRGB support | Builds and works, including Direct mode |
 | udev rule | Confirmed |
 | 2.4G dongle: settings and effect colours | Working, see `docs/wireless.md` |
-| Screen upload (cable) | Working, see `docs/screen.md` |
-| Key remapping (cable, base layer) | Decoded, see `docs/keymap.md` |
-| Bluetooth, macros | Not studied |
-| 2.4G dongle: per-key and live colours | Working, see `docs/wireless.md` |
+| 2.4G dongle: per-key colours | Working, see `docs/wireless.md` |
+| 2.4G dongle: live colours | Working, see `docs/wireless.md` |
+| Screen upload (USB cable) | Working, see `docs/screen.md` |
+| Screen upload (2.4G dongle) | Not possible |
+| Key remapping (USB cable, base layer) | Decoded, see `docs/keymap.md` |
+| Key remapping (2.4G dongle) | Not studied |
+| Macros (USB cable) | Not studied |
+| Macros (2.4G dongle) | Not studied |
+| Bluetooth configuration | Not supported |
 
 ## To do
 
