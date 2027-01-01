@@ -71,18 +71,21 @@ There are currently two related projects:
 
 | Document | Content |
 |:--|:--|
-| [Hardware](docs/hardware.md) | Identifiers, interfaces, matrix |
-| [HID descriptors](docs/hid-descriptors.md) | Decoded reports |
-| [Protocol](docs/protocol.md) | Packet format and commands |
-| [Transactions](docs/transactions.md) | Sequences and setup packets |
-| [Config block](docs/config-block.md) | 128-byte map with samples |
-| [Effects](docs/effects.md) | Firmware effect numbers |
-| [Key map](docs/key-map.md) | LED indices and matrix |
-| [Method](docs/method.md) | How the data was obtained |
-| [Capture guide](docs/capture-guide.md) | Reproducing the captures |
-| [Test matrix](docs/test-matrix.md) | What has been verified |
-| [Open questions](docs/open-questions.md) | What is still unknown |
-| [Safety](docs/safety.md) | Risks |
+| [Capture guide](docs/capture-guide.md) | Reproducing USB captures |
+| [Config block](docs/config-block.md) | 128-byte configuration map with samples |
+| [Effects](docs/effects.md) | Firmware effect numbers and parameters |
+| [Hardware](docs/hardware.md) | USB identifiers, interfaces and keyboard matrix |
+| [HID descriptors](docs/hid-descriptors.md) | Decoded HID descriptors and reports |
+| [Key map](docs/key-map.md) | LED indices and keyboard matrix |
+| [Keymap](docs/keymap.md) | Key remapping and keymap protocol |
+| [Method](docs/method.md) | Reverse-engineering methodology |
+| [Open questions](docs/open-questions.md) | Remaining unknowns and research questions |
+| [Protocol](docs/protocol.md) | Packet formats and commands |
+| [Safety](docs/safety.md) | Protocol risks and precautions |
+| [Screen](docs/screen.md) | Screen image upload protocol |
+| [Test matrix](docs/test-matrix.md) | Features and verification status |
+| [Transactions](docs/transactions.md) | Transaction sequences and setup packets |
+| [Wireless](docs/wireless.md) | 2.4 GHz dongle protocol and supported features |
 
 Raw data is available in [`data/`](data): descriptors, config and palette samples, CSV tables.
 
