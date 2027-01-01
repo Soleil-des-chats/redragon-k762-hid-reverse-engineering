@@ -28,19 +28,17 @@ There are currently two related projects:
 
 - **[TerraTerra](https://github.com/Soleil-des-chats/TerraTerra)**
 
-  A planned, general-purpose HID configuration application designed to support multiple keyboards and devices.
+  A HID configuration application initially developed for the Terraflare Pro keyboard.
 
-  Its goal is to provide a unified interface for configuring compatible HID devices, rather than being limited to a single keyboard model.
-
-  Planned features include:
+  Features include:
   - RGB lighting control
   - Key remapping
   - Screen control and image uploads
   - Clock and date configuration
 
-  The Redragon K762 is one of the devices being targeted, with support based on the reverse-engineering work documented in this repository.
+  Support for other keyboards may be added in the future.
 
-  **Note:** Development has not been published yet. The repository is currently empty, with no source code or binaries available.
+  **Note:** The source code and binaries are not publicly available yet.
 
 ## Status
 
